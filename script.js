@@ -1,4 +1,4 @@
-const API_KEY = "AQ.Ab8RN6L7EeOU0TlEtawGhrflrtVkucPDRIEAxXJkEkDF22rOhQ";
+const API_KEY = "";
 
 async function ask() {
   const input = document.getElementById("text");
